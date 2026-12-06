@@ -19,13 +19,13 @@ export default function About() {
     >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3">
-        I hold a <span className="font-medium">B.S. in Computer Science</span> from HITEC University, Taxila (2026, CGPA 3.65/4.0) and have{" "}
+        I hold a <span className="font-medium">B.S. in Computer Science</span> and have{" "}
         <span className="font-medium">2 years of self-directed experience</span> shipping production applications with integrated AI and large language model (LLM) pipelines.
       </p>
 
       <p className="mb-3">
-        Across my work—from <span className="font-medium">AI Productivity Tracker</span> and <span className="font-medium">VibeDiligence</span> to{" "}
-        <span className="font-medium">Class Pilot</span> and <span className="font-medium">SOC Shield</span>—I build end-to-end systems spanning React and Next.js interfaces, Python and FastAPI REST APIs, PostgreSQL/Supabase databases, RAG vector search, and data analytics with pandas and scikit-learn.
+        Across my work, from <span className="font-medium">AI Productivity Tracker</span> and <span className="font-medium">VibeDiligence</span> to{" "}
+        <span className="font-medium">Class Pilot</span> and <span className="font-medium">SOC Shield</span>, I build complete systems spanning React and Next.js interfaces, Python and FastAPI REST APIs, PostgreSQL and Supabase databases, RAG vector search, and data analytics with pandas and scikit-learn.
       </p>
 
       <p>
