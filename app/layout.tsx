@@ -10,11 +10,16 @@ import { Toaster } from "react-hot-toast";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Hasham Ahmed | Personal Portfolio",
+  title: "Hasham Ahmed | Full Stack Developer",
   description:
-    "Hasham Ahmed is a Full-Stack Developer and Computer Science student specializing in React, Next.js, and AI integrations.",
+    "Hasham Ahmed is a Full Stack Developer specializing in AI & LLM Integrations, building production applications with React, Next.js, Python, and FastAPI.",
   icons: {
-    icon: "/favicon.png",
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/favicon.png", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
   },
 };
 

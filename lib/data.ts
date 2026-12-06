@@ -1,3 +1,4 @@
+import aiTracker from "@/public/ai_tracker.png"
 import classPilot from "@/public/classpilot.png"
 import socShield from "@/public/socshield.png"
 import vibeDiligence from "@/public/vibediligence.png"
@@ -56,43 +57,69 @@ export const links = [
 
 export const projectsData = [
   {
+    title: "AI Productivity Tracker",
+    description:
+      "Privacy-first Windows usage analytics platform that categorizes computer time, warns on overuse, forecasts daily limits up to 3 days ahead, and delivers 7/30-day KPIs and K-Means usage clusters.",
+    tags: ["Python", "FastAPI", "SQLite", "React", "scikit-learn", "Docker"],
+    imageUrl: aiTracker,
+    url: "https://github.com/ahmed-hashamm/ai-productivity-tracker",
+  },
+  {
+    title: "VibeDiligence",
+    description:
+      "AI-powered GitHub due diligence SaaS that audits any repository across 6 codebase dimensions and generates an AI-scored PDF report in under 2 minutes with Paddle payment integration.",
+    tags: ["Next.js 14", "OpenAI API", "Supabase", "TypeScript", "PDF Generation"],
+    imageUrl: vibeDiligence,
+    url: "https://vibediligence.tech",
+  },
+  {
     title: "Class Pilot",
     description:
-      "An AI-driven educational platform designed to streamline classroom management and enhance student engagement through intelligent automation and real-time collaboration.",
-    tags: ["Next.js", "OpenAI", "Supabase", "Tailwind", "TypeScript"],
+      "AI-automated e-classroom platform featuring a RAG pipeline with pgvector similarity search for course-based Q&A, sub-minute LLM assignment grading, and real-time multi-tenant collaboration.",
+    tags: ["Next.js 14", "OpenAI API", "Supabase", "pgvector", "RAG"],
     imageUrl: classPilot,
+    url: "https://theclasspilot.com",
   },
   {
     title: "SOC Shield",
     description:
-      "A comprehensive security operations center dashboard for real-time threat monitoring, incident response, and vulnerability management, featuring advanced data visualization.",
-    tags: ["Next.js", "Supabase", "TypeScript", "Framer Motion", "shadcn/ui"],
+      "Threat-blocking Chrome extension and Next.js security dashboard with daily threat feed ingestion into Postgres, RBAC, JWT authentication, API rate limiting, and one-click PDF incident reports.",
+    tags: ["Next.js", "PostgreSQL", "RBAC", "JWT", "Chrome Extension"],
     imageUrl: socShield,
-  },
-  {
-    title: "Vibe Dilligence",
-    description:
-      "An advanced GitHub repository audit tool tailored for vibe-coded startups and technical due diligence, providing deep insights into code quality, contributor patterns, and architectural health.",
-    tags: ["Next.js", "TypeScript", "AI Integration", "Framer Motion", "GitHub API"],
-    imageUrl: vibeDiligence,
+    url: "https://github.com/ahmed-hashamm/soc-shield",
   },
 ] as const;
 
 export const skillsData = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "TypeScript",
   "React",
   "Next.js",
+  "TypeScript",
+  "JavaScript",
+  "Tailwind CSS",
+  "HTML/CSS",
+  "Recharts",
+  "Python",
+  "FastAPI",
   "Node.js",
-  "Git",
-  "Tailwind",
-  "MongoDB",
-  "Mongoose",
-  "Framer Motion",
-  "Express",
+  "RESTful APIs",
+  "PostgreSQL",
+  "SQLite",
+  "Supabase",
+  "SQL",
   "OpenAI API",
-  "AI Integration",
-  "Redux",
+  "RAG",
+  "Vector Search",
+  "Prompt Engineering",
+  "pandas",
+  "scikit-learn",
+  "JWT & OAuth 2.0",
+  "RBAC",
+  "API Security",
+  "OWASP ZAP",
+  "bcrypt",
+  "pytest",
+  "Docker",
+  "Linux",
+  "Git & GitHub",
+  "GitHub Actions",
 ] as const;

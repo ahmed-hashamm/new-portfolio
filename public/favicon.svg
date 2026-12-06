@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Round white circle background -->
+  <circle cx="256" cy="256" r="248" fill="#ffffff" />
+
+  <!-- Thicker lowercase 'h' with rounded corners in dark purple -->
+  <path
+    d="M188 128V336M188 264C188 220 222 198 258 198C296 198 324 222 324 264V336"
+    stroke="#3b0764"
+    stroke-width="52"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Dark purple arc along the bottom of the circle -->
+  <path
+    d="M118 408A206 206 0 0 0 394 408"
+    stroke="#3b0764"
+    stroke-width="24"
+    stroke-linecap="round"
+  />
+</svg>

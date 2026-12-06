@@ -50,9 +50,9 @@ export default function Intro() {
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}
       >
-        <span className="font-bold">Hello, I'm Hasham Ahmed.</span> I am a{" "}
-        <span className="font-bold">Full-Stack Developer</span> and{" "}
-        <span className="font-bold">Computer Science student</span> specializing in building intelligent, scalable web applications with React, Next.js, and modern AI integrations.
+        <span className="font-bold">Hello, I&apos;m Hasham Ahmed.</span> I&apos;m a{" "}
+        <span className="font-bold">Full Stack Developer</span> specializing in{" "}
+        <span className="font-bold">AI &amp; LLM Integrations</span>, with 2 years of experience shipping production applications using React, Next.js, Python, and FastAPI.
       </motion.h1>
 
       <motion.div

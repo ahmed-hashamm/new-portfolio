@@ -19,17 +19,20 @@ export default function About() {
     >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3">
-        I am a <span className="font-medium">Computer Science student</span> and a{" "}
-        <span className="font-medium">Self-Taught Full-Stack Developer</span>. My journey in technology is driven by a deep curiosity for solving complex problems and a commitment to continuous growth. I have honed my skills through building real-world applications and collaborating with industry mentors.
+        I hold a <span className="font-medium">B.S. in Computer Science</span> from HITEC University, Taxila (2026, CGPA 3.65/4.0) and have{" "}
+        <span className="font-medium">2 years of self-directed experience</span> shipping production applications with integrated AI and large language model (LLM) pipelines.
       </p>
 
       <p className="mb-3">
-        My technical expertise includes <span className="font-medium">React, Next.js, Node.js, and MongoDB</span>, with a strong focus on <span className="font-medium">TypeScript</span> and <span className="font-medium">AI integrations</span>. I take pride in transforming intricate requirements into clean, efficient, and user-centric digital solutions.
+        Across my work—from <span className="font-medium">AI Productivity Tracker</span> and <span className="font-medium">VibeDiligence</span> to{" "}
+        <span className="font-medium">Class Pilot</span> and <span className="font-medium">SOC Shield</span>—I build end-to-end systems spanning React and Next.js interfaces, Python and FastAPI REST APIs, PostgreSQL/Supabase databases, RAG vector search, and data analytics with pandas and scikit-learn.
       </p>
 
       <p>
-        I am currently contributing to various technical projects and am actively seeking a{" "}
-        <span className="font-medium">Software Developer role</span> where I can leverage my skills to build impactful products and grow within a professional engineering team.
+        I have also gained hands-on experience as a{" "}
+        <span className="font-medium">Cyber Security (Application Security) Intern</span> at DevelopersHub Corporation,{" "}
+        <span className="font-medium">Freelance Full Stack Developer</span> for SOC Shield, and{" "}
+        <span className="font-medium">Frontend Developer Intern</span> at Kode Studio, alongside certifications from Anthropic, The Linux Foundation (OpenSSF), HackerRank, and Cisco.
       </p>
 
     </motion.section>
